@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import Child from './component-talk/direct-family/child.vue';
 import Father from './component-talk/direct-family/father.vue';
 
 </script>
@@ -36,6 +35,6 @@ import HelloWorld from './components/HelloWorld.vue'
 </style> -->
 <template>
   <div>
-   <Father></Father>
+    <Father />
   </div>
 </template>

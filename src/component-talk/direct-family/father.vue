@@ -11,13 +11,19 @@ function increment() {
 </script>
 
 <template>
-<Child :title="title" :count="count"  @reset="count=0"/>
+  <Child
+    :title="title"
+    :count="count"
+    @reset="count=0"
+  />
 
 
   <div class="component">
     <h2>ComponentTitle</h2>
     <p>当前计数: {{ count }}</p>
-    <button @click="increment">增加</button>
+    <button @click="increment">
+      增加
+    </button>
   </div>
 </template>
 

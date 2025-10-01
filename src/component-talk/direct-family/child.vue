@@ -14,7 +14,7 @@ const props = defineProps<Props>();
 // 1. Define the events this component can emit
 
 const emit = defineEmits(['reset']);
-
+ 
 // 2. Use the emit function to trigger the event
 function resetCount() {
   emit('reset', 0);
@@ -28,11 +28,15 @@ function increment() {
 
 <template>
   <div class="child-component">
-    <h2>{{props.title}}</h2>
-     <p>count from Parent: {{props.count }}</p>
+    <h2>{{ props.title }}</h2>
+    <p>count from Parent: {{ props.count }}</p>
     <p>count from itself: {{ count }}</p>
-    <button @click="increment">增加</button>
-    <button @click="resetCount">重置</button>
+    <button @click="increment">
+      增加
+    </button>
+    <button @click="resetCount">
+      重置
+    </button>
   </div>
 </template>
 
