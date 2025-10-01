@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import Father from './component-talk/direct-family/father.vue';
 
+import RefReactive from './component-talk/ref-reactive/ref-reactive.vue';
+import ComputedWatch from './component-talk/computed-watch/computed-watch.vue';
 </script>
 
 <!-- <script setup lang="ts">
@@ -35,6 +36,8 @@ import HelloWorld from './components/HelloWorld.vue'
 </style> -->
 <template>
   <div>
-    <Father />
+    <!-- <Father /> -->
+    <RefReactive />
+    <ComputedWatch />
   </div>
 </template>
