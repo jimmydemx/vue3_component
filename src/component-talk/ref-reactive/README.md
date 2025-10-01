@@ -1,0 +1,5 @@
+- 使用了`<script setup>`就不需要再写`export defineComponent`了
+- 使用ref或者reactive都可以定义响应式数据，都可以实现当数据变化时候，模板会自动更新
+- 一般ref是用来定义简单类型的响应式数据，比如数字、字符串、布尔值等，而reactive是用来定义复杂类型的响应式数据，比如对象、数组等
+- 在defineComponent中也可以定义props以及emit，但是在`<script setup>`中定义props以及emit更加方便
+- props对于接受父组件传递过来的props数据，emit对于触发父组件定义的事件
