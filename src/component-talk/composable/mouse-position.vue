@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { calcuateMousePosition } from './mouse-action';
+import { URLLoader } from './url-loader';
 
 const {xAxis,yAxis} = calcuateMousePosition();
-
+const {result, sendRequest} = URLLoader<{message:string}>("https://dog.ceo/api/breeds/image/random");
 
 </script>
 
@@ -14,6 +15,17 @@ const {xAxis,yAxis} = calcuateMousePosition();
       <p>x: {{ xAxis }}</p>
       <p>y: {{ yAxis }}</p>
     </div>
+    <div>
+      <img
+        :src="result?.message as string"
+        alt=""
+      > 
+    </div>
+  </div>
+  <div>
+    <button @click="sendRequest">
+      Get Random Dog Image
+    </button>
   </div>
 </template>
 

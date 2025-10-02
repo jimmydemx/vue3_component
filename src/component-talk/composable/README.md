@@ -60,3 +60,21 @@ export function useCounter() {
   };
 }
 ```
+
+toRefs 可以将响应式对象转换为普通对象，但是普通对象的属性不是响应式的。
+现在name变成了ref，age也变成了ref；都变成响应式
+`注意`:如果不使用toRefs, 然后直接使用user.name和user.age, 那么name和age不是响应式的。
+```typescript
+import { toRefs } from 'vue';
+const user = reactive({
+  name: 'John Doe',
+  age: 30,
+});
+
+const userRefs = toRefs(user);
+console.log(userRefs.name.value); // 'John Doe'
+console.log(userRefs.age.value); // 30
+
+
+
+```
