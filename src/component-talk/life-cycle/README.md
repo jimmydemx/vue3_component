@@ -1,0 +1,4 @@
+- beforeMounts 组件挂载前调用
+- mounted 组件挂载后调用 (DOM已经挂载了)
+- 在数据更新以后 mounted 会变为beforeUpdate 以及updated
+- 最后，组件卸载时候会调用unmounted 函数
