@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import MousePosition from './component-talk/composable/mouse-position.vue';
 
-import Provide from './component-talk/inject/provide.vue';
+
+
 </script>
 
 <!-- <script setup lang="ts">
@@ -38,6 +40,7 @@ import HelloWorld from './components/HelloWorld.vue'
     <!-- <Father /> -->
     <!-- <RefReactive />
     <LifeCycle /> -->
-    <Provide />
+    <!-- <Provide /> -->
+    <MousePosition />
   </div>
 </template>
