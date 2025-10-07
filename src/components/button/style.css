@@ -1,0 +1,129 @@
+.j-button{
+    --j-button-font-weight:var(--j-font-weight-primary);
+    --j-button-border-color: var(--j-border-color);
+    --j-button-bg-color:var(--j-fill-color-blank);
+    --j-button-text-color: var(--j-text-color-regular);
+    --j-button-hover-border-color: var(--j-color-primary-light-7);
+    --j-button-hover-bg-color: var(--j-color-primary-light-9);
+    --j-button-hover-text-color: var(--j-color-primary);
+    --j-button-disabled-bg-color: var(--j-fill-color-blank);
+    --j-button-disabled-border-color: var(--j-border-color-light);
+    --j-button-disabled-text-color: var(--j-text-color-disabled);
+    --j-button-active-border-color: var(--j-color-primary);
+    --j-button-active-bg-color: var(--j-button-hover-bg-color);
+    --j-button-active-text-color: var(--j-button-hover-text-color);
+    --j-button-active-color: var(--j-text-color-primary);
+    --j-button-outline-color:var(--j-color-primary-light-5);
+}
+
+
+.j-button{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+    height: 32px;
+    white-space: nowrap;
+    cursor: pointer;
+    text-align: center;
+    background: var(--j-button-bg-color);
+    border:var(--j-border);
+    border-color:var(--j-button-border-color);
+    color: var(--j-button-text-color);
+    text-align: center;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.1s;
+    font-weight: var(--j-button-font-weight);
+    user-select: none;
+    padding: 8px 15px;
+    font-size: var(--j-font-size-base);
+    border-radius: var(--j-border-radius-base);
+
+    & + & {
+        margin-left: 12px;
+    }
+
+    &:hover,
+    &:focus{
+        background: var(--j-button-hover-bg-color);
+        border-color: var(--j-button-hover-border-color);
+        color: var(--j-button-hover-text-color);
+        outline: none;
+    }
+
+    &:active{
+        background: var(--j-button-active-bg-color);
+        border-color: var(--j-button-active-border-color);
+        color: var(--j-button-active-text-color);
+        outline: none;
+    }
+
+    &.is-plain{
+        background: var(--j-button-bg-color);
+        border-color: var(--j-color-primary);
+        color: var(--j-color-primary);
+    }
+
+    &.is-round{
+        border-radius: var(--j-border-radius-round);
+    }
+
+    &.is-circle{
+        border-radius: 50%;
+        padding:8px;
+    }
+
+     &.is-disabled, &.is-disabled:hover, &.is-disabled:focus,
+     &[disabled], &[disabled]:hover, &[disabled]:focus{
+        background: var(--j-button-disabled-bg-color);
+        border-color: var(--j-button-disabled-border-color);
+        color: var(--j-button-disabled-text-color);
+        cursor: not-allowed;
+        background-image: none;
+    }
+
+    
+    @each $color in primary, success, warning, danger, info{
+        &.j-button--$(color){
+            --j-button-border-color: var(--j-color-$(color));
+            --j-button-bg-color: var(--j-color-$(color));
+            --j-button-text-color: var(--j-color-white);
+            --j-button-hover-border-color: var(--j-color-$(color)-light-3);
+            --j-button-hover-bg-color: var(--j-color-$(color)-light-3);
+            --j-button-hover-text-color: var(--j-color-white);
+            --j-button-disabled-bg-color: var(--j-color-$(color)-light-5);
+            --j-button-disabled-border-color: var(--j-color-$(color)-light-5);
+            --j-button-disabled-text-color: var(--j-color-white);
+            --j-button-active-border-color: var(--j-color-$(color)-dark-2);
+            --j-button-active-bg-color: var(--j-color-$(color)-dark-2);
+            --j-button-active-text-color: var(---j-color-white);
+        }
+        &.j-button--$(color).is-plain{
+            --j-button-bg-color: var(--j-color-$(color)-light-8);
+            --j-button-text-color: var(--j-color-$(color));
+            --j-button-border-color: var(--j-color-$(color)-light-5);
+            --j-button-hover-border-color: var(--j-color-$(color));
+            --j-button-hover-bg-color: var(--j-color-$(color));
+            --j-button-hover-text-color: var(--j-color-white);
+            --j-button-active-text-color: var(---j-color-white);
+        }
+
+    }
+            &.j-button--large{
+            --j-button-size:40px;
+            height: var(--j-button-size);
+            padding: 12px 19px;
+            font-size: var(--j-font-size-base);
+            border-radius:var(--j-border-radius-base);
+        }
+                &.j-button--small{
+            --j-button-size:24px;
+            height: var(--j-button-size);
+            padding: 5px 11px;
+            font-size: var(--j-font-sizde-extra-small);
+            border-radius:calc(var(--j-font-sizde-extra-small) - 1px);
+        }
+}
+
+

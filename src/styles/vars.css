@@ -1,0 +1,88 @@
+:root {
+    --j-color-white: #ffffff;
+    --j-color-black: #000000;
+    --j-color-primary: #409eff;
+  @for $i from 1 to 3 {
+        --test-variable-$(i): $(i)px;
+    }
+    --j-color-primary-light-3: #79bbff;
+    --j-color-primary-light-5: #a0cfff;
+    --j-color-primary-light-7: #c6e2ff;
+    --j-color-primary-light-8: #d9ecff;
+    --j-color-primary-light-9:  #ecf5ff;
+    --j-color-primary-dark-2: #337ecc;
+    --j-color-success: #67c23a;
+    --j-color-success-light-3: #95d475;
+    --j-color-success-light-5: #b3e19d;
+    --j-color-success-light-7: #d1edc4;
+    --j-color-success-light-8: #e1f3d8;
+    --j-color-success-light-9: #f0f9eb;
+    --j-color-success-dark-2: #529b2e;
+    --j-color-warning: #e6a23c;
+    --j-color-warning-light-3: #eebe77;
+    --j-color-warning-light-5: #f3d19e;
+    --j-color-warning-light-7: #f8e3c5;
+    --j-color-warning-light-8: #faecd8;
+    --j-color-warning-light-9: #fdf6ec;
+    --j-color-warning-dark-2: #b88230;
+    --j-color-danger: #f56c6c;
+    --j-color-danger-light-3: #f89898;
+    --j-color-danger-light-5: #fab6b6;
+    --j-color-danger-light-7: #fcd3d3;
+    --j-color-danger-light-8: #fde2e2;
+    --j-color-danger-light-9: #fef0f0;
+    --j-color-danger-dark-2: #c45656;
+    --j-color-info: #909399;
+    --j-color-info-light-3: #b1b3b8;
+    --j-color-info-light-5: #c8c9cc;
+    --j-color-info-light-7: #dedfe0;
+    --j-color-info-light-8: #e9e9eb;
+    --j-color-info-light-9: #f4f4f5;
+    --j-color-info-dark-2: #73767a;
+
+    /* 中性色彩: ; */
+    --j-bg-color: #ffffff;
+    --j-bg-color-page: #f2f3f5;
+    --j-bg-color-overlay: #ffffff;
+    --j-text-color-primary: #303133;
+    --j-text-color-regular: #606266;
+    --j-text-color-secondary: #909399;
+    --j-text-color-placeholder: #a8abb2;
+    --j-text-color-disabled: #c0c4cc;
+    --j-border-color: #dcdfe6;
+    --j-border-color-light: #e4e7ed;
+    --j-border-color-lighter:#ebeef5;
+    --j-border-color-extra-light:#f2f6fc;
+    --j-border-color-dark:#d4d7de;
+    --j-boarder-color-darker:#cdd0d6;
+    --j-fill-color:#f0f2f5;
+    --j-fill-color-light:#f5f7fa;
+    --j-fill-color-ligher:#fafcff;
+    --j-fill-color-dark:#ebedf0;
+    --j-fill-color-darker:#e6e8eb;
+    --j-fill-color-blank:#ffffff;
+
+
+    /* border */
+    --j-border-width:1px;
+    --j-border-style:solid;
+    --j-border-color-hover: var(--j-text-color-disabled);
+    --j-border: var(--j-border-width) var(--j-border-style) var(--j-border-color);
+    --j-border-raduis-base: 4px;
+    --j-border-radius-small: 2px;
+    --j-border-radius-round: 20px;
+    --j-border-raduis-circle: 100%;
+
+    --j-font-size-extra-large: 20px;
+    --j-font-size-large:18px;
+    --j-font-size-meduim: 16px;
+    --j-font-size-base: 14px;
+    --j-font-size-small: 13px;
+    --j-font-size-extra-small: 12px;
+    --j-font-family: "Helvetica Neue"m Helvetica "PingFang SC";
+    --j-font-weight-primary: 500;
+
+    --j-disabled-bg-color: var(--j-fill-color-light);
+    --j-disabled-text-color: var(--j-text-color-placeholder);
+    --j-disabled-border-color: var(--j-border-color-light);
+}

@@ -1,0 +1,24 @@
+body{
+font-family: var(--j-font-family);
+font-weight: 400;
+font-size: var(--j-font-size-base);
+color:var( --j-text-color-primary);
+-wekit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+-webkit-tap-highlight-color: transparent;
+}
+
+
+a{
+    color:var(--j-color-primary);
+    text-decoration: none;
+}
+
+&:hover,
+&:focus{
+    color: var(--j-color-primary-light-3);
+}
+
+&:active{
+    color:var(--j-color-primary-dark-2);
+}

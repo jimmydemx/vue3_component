@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import MousePosition from './component-talk/composable/mouse-position.vue';
+import PiniaExample from './component-talk/pinia/pinia-example.vue';
+import TestButton from './components/button/test-button.vue';
+
 
 
 
@@ -41,6 +43,14 @@ import HelloWorld from './components/HelloWorld.vue'
     <!-- <RefReactive />
     <LifeCycle /> -->
     <!-- <Provide /> -->
-    <MousePosition />
+    <!-- <MousePosition /> -->
+    <PiniaExample />
+    <TestButton />
+    <a
+      href="https://vite.dev"
+      target="_blank"
+    >
+      fawfwaf
+    </a>
   </div>
 </template>
