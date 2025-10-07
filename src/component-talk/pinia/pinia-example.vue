@@ -18,7 +18,7 @@ import { useCounterStore } from './counter';
 // Use the store
 const counter = useCounterStore();
 
-counter.$subscribe((mutation, state) => {
+counter.$subscribe((mutation: unknown, state: unknown) => {
   console.log('Pinia State Mutation:', mutation, state);
 });
 </script>
