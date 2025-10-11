@@ -85,4 +85,8 @@
     --j-disabled-bg-color: var(--j-fill-color-light);
     --j-disabled-text-color: var(--j-text-color-placeholder);
     --j-disabled-border-color: var(--j-border-color-light);
+
+
+    /* transition */
+    --j-transition-duration: 0.3s;
 }
