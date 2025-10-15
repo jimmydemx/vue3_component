@@ -25,6 +25,11 @@ watch(count, (newCount, oldCount) => {
 
 });
 
+watch([()=>user.age,count],([age_new,count_new],[age_old,count_old])=>{
+     console.log(`age changed from ${age_old} to ${age_new}`);
+     console.log(`count changed from ${count_old} to ${count_new}`);
+});
+
 
 function increment() {
   count.value++;
