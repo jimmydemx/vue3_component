@@ -1,4 +1,4 @@
-import {type Ref, watch } from "vue";
+import { watch } from "vue";
 
 export function useZip<T extends Array<any>>(sources:T,callback:(values:T)=>void):any{
 
