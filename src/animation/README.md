@@ -1,6 +1,7 @@
 # 使用transition实现动画
 
 可以使用Transition包裹需要动画的元素(v-show, v-if等)，比如CollapseItem的内容部分。
+注意 `name='fade'`一定需要加，否则动画效果不生效。
 
 ```html
 <Transition name="fade">
