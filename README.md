@@ -148,3 +148,22 @@ export default tseslint.config(
 );
 
 ```
+
+
+
+# 什么会拖慢开发
+
+1，有时候效果显示不出来 -重启电脑
+2，
+
+
+
+
+# Test 
+
+```bash
+npm install -D vitest
+# 在做测试的时候使用
+npx vitest example // example 是测试的一部分就可以了
+
+```

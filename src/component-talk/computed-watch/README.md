@@ -25,6 +25,13 @@ watch([count,()=>user.age], (newCount, oldCount) => {
   console.log(`count changed from ${oldCount} to ${newCount}`);
   title=  'title'+newCount[0]+newCount[1];
 });
+
+// 或者是数组，相当于combineLatest，当任意一个observable变化时候，会触发回调函数
+
+watch([()=>user.age,count],([age_new,count_new],[age_old,count_old])=>{
+     console.log(`age changed from ${age_old} to ${age_new}`);
+     console.log(`count changed from ${count_old} to ${count_new}`);
+});
 ```
 
 
